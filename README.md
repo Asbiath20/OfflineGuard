@@ -1,2 +1,0 @@
-# OfflineGuard
-ofline blocker
